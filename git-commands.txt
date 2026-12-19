@@ -1,0 +1,61 @@
+DEVOPS GIT BASICS - COMMAND SUMMARY
+
+1. pwd
+   Display current working directory.
+
+2. mkdir devops-git-basics
+   Create project directory.
+
+3. cd devops-git-basics
+   Navigate into project directory.
+
+4. git init
+   Initialize Git repository.
+
+5. git branch -M main
+   Rename current branch to main.
+
+6. git config --global user.name
+   Configure Git username.
+
+7. git config --global user.email
+   Configure Git email.
+
+8. git add README.md version.txt
+   Stage project files.
+
+9. git status
+   Check repository status.
+
+10. git diff --cached
+    Display staged changes.
+
+11. git commit -m "Initial commit"
+    Create first commit.
+
+12. git remote add origin REPOSITORY_URL
+    Connect local repository to GitHub.
+
+13. git remote -v
+    Verify remote repository.
+
+14. git push -u origin main
+    Push initial commit to GitHub.
+
+15. nano version.txt
+    Edit project version.
+
+16. git diff
+    Display file modifications.
+
+17. git add version.txt
+    Stage updated version file.
+
+18. git commit -m "Updated version file"
+    Create second commit.
+
+19. git push
+    Push latest commit to GitHub.
+
+20. git log --oneline
+    Display commit history.
